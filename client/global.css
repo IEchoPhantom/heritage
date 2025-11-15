@@ -1,0 +1,124 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 0 0% 99.5%;
+    --foreground: 218 20% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 218 20% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 20% 16%;
+
+    --primary: 259 78% 34%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 39 100% 51%;
+    --secondary-foreground: 218 20% 16%;
+
+    --muted: 218 14% 45%;
+    --muted-foreground: 218 20% 16%;
+
+    --accent: 259 78% 34%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 218 14% 88%;
+    --input: 218 14% 92%;
+    --ring: 259 78% 34%;
+
+    --radius: 0.625rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 218 20% 16%;
+    --sidebar-primary: 259 78% 34%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 39 100% 51%;
+    --sidebar-accent-foreground: 218 20% 16%;
+    --sidebar-border: 218 14% 88%;
+    --sidebar-ring: 259 78% 34%;
+
+    --heritage-gold: 39 100% 51%;
+    --heritage-deep: 259 78% 34%;
+    --heritage-stone: 225 10% 78%;
+    --heritage-sage: 155 30% 65%;
+  }
+
+  .dark {
+    --background: 218 25% 12%;
+    --foreground: 0 0% 98%;
+
+    --card: 218 25% 18%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 218 25% 18%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 259 78% 56%;
+    --primary-foreground: 218 25% 12%;
+
+    --secondary: 39 100% 51%;
+    --secondary-foreground: 218 25% 12%;
+
+    --muted: 218 20% 35%;
+    --muted-foreground: 218 14% 65%;
+
+    --accent: 259 78% 56%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 218 20% 25%;
+    --input: 218 20% 20%;
+    --ring: 259 78% 56%;
+
+    --sidebar-background: 218 25% 12%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 259 78% 56%;
+    --sidebar-primary-foreground: 218 25% 12%;
+    --sidebar-accent: 39 100% 51%;
+    --sidebar-accent-foreground: 218 25% 12%;
+    --sidebar-border: 218 20% 25%;
+    --sidebar-ring: 259 78% 56%;
+
+    --heritage-gold: 39 100% 51%;
+    --heritage-deep: 259 78% 56%;
+    --heritage-stone: 225 15% 45%;
+    --heritage-sage: 155 30% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}
